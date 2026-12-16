@@ -1,0 +1,24 @@
+{
+  "name": "IVORY — студия красоты",
+  "short_name": "IVORY",
+  "description": "Маникюр, педикюр, брови, ресницы в Санкт-Петербурге.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F5F0",
+  "theme_color": "#F7F5F0",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./og-image.jpg",
+      "sizes": "120x63",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
